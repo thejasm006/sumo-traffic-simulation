@@ -1,0 +1,16 @@
+<tlLogics>
+    <tlLogic id="Center" type="static" programID="my_program" offset="0">
+        <phase duration="24" state="GGrrrrrr"/>
+        <phase duration="3"  state="yyrrrrrr"/>
+        <phase duration="3"  state="rrrrrrrr"/>
+        <phase duration="24" state="rrGGrrrr"/>
+        <phase duration="3"  state="rryyrrrr"/>
+        <phase duration="3"  state="rrrrrrrr"/>
+        <phase duration="24" state="rrrrGGrr"/>
+        <phase duration="3"  state="rrrryyrr"/>
+        <phase duration="3"  state="rrrrrrrr"/>
+        <phase duration="24" state="rrrrrrGG"/>
+        <phase duration="3"  state="rrrrrryy"/>
+        <phase duration="3"  state="rrrrrrrr"/>
+    </tlLogic>
+</tlLogics>

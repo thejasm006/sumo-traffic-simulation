@@ -1,0 +1,7 @@
+# Python dependencies for SUMO TraCI simulation
+# Install with: pip install -r requirements.txt
+# Note: Eclipse SUMO must also be installed separately (see README)
+
+traci>=1.27.0
+sumolib>=1.27.0
+numpy>=1.24.0

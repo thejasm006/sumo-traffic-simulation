@@ -1,0 +1,10 @@
+<connections>
+    <connection from="N2C" to="C2S" fromLane="0" toLane="0" tl="Center" linkIndex="0"/>
+    <connection from="N2C" to="C2S" fromLane="1" toLane="1" tl="Center" linkIndex="1"/>
+    <connection from="E2C" to="C2W" fromLane="0" toLane="0" tl="Center" linkIndex="2"/>
+    <connection from="E2C" to="C2W" fromLane="1" toLane="1" tl="Center" linkIndex="3"/>
+    <connection from="S2C" to="C2N" fromLane="0" toLane="0" tl="Center" linkIndex="4"/>
+    <connection from="S2C" to="C2N" fromLane="1" toLane="1" tl="Center" linkIndex="5"/>
+    <connection from="W2C" to="C2E" fromLane="0" toLane="0" tl="Center" linkIndex="6"/>
+    <connection from="W2C" to="C2E" fromLane="1" toLane="1" tl="Center" linkIndex="7"/>
+</connections>
